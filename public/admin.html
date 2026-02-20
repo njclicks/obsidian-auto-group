@@ -1,14 +1,18 @@
-
 <!DOCTYPE html>
-<html>
-<head><title>Admin</title></head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
 <body>
-<h2>Admin Dashboard</h2>
-<div id="bookings"></div>
-<script>
-fetch('/bookings').then(r=>r.json()).then(d=>{
-document.getElementById('bookings').innerHTML=JSON.stringify(d,null,2)
-})
-</script>
+  <header class="topbar"><div class="container nav"><div class="brand"><h1>Obsidian Auto Group</h1><span>Admin</span></div></div></header>
+  <section class="section"><div class="container"><h2 class="section-title">Bookings</h2><pre id="bookings" class="form-wrap"></pre></div></section>
+  <script>
+  fetch('/bookings').then(r=>r.json()).then(d=>{
+    document.getElementById('bookings').textContent = JSON.stringify(d,null,2)
+  })
+  </script>
 </body>
 </html>

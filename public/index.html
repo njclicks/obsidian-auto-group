@@ -1,23 +1,53 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Obsidian Auto Group</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obsidian Auto Group | Luxury Vehicle Hire</title>
+  <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
-<h1>Obsidian Auto Group</h1>
-<a href="/admin.html">Admin Panel</a>
-<form action="/book" method="POST">
-<input name="name" placeholder="Name" required>
-<input name="email" placeholder="Email" required>
-<select name="city">
-<option>London</option><option>Manchester</option><option>Birmingham</option><option>Nottingham</option>
-</select>
-<select name="vehicle">
-<option>Lamborghini Huracan</option><option>Rolls Royce Ghost</option><option>Luxury Van</option>
-</select>
-<button>Book Now</button>
-</form>
+  <div class="page-transition"></div>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="/index.html" data-nav><h1>Obsidian Auto Group</h1><span>Private, Premium, Discreet</span></a>
+      <nav class="menu">
+        <a class="active" href="/index.html" data-nav>Home</a>
+        <a href="/fleet.html" data-nav>Fleet</a>
+        <a href="/services.html" data-nav>Services</a>
+        <a href="/contact.html" data-nav>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content" data-animate>
+      <div class="kicker">Luxury Vehicle Hire & Executive Protection</div>
+      <h2>Confidence. Discretion. Excellence.</h2>
+      <p>High-end chauffeured vehicles and secure transport services across the United Kingdom, crafted in a signature obsidian and gold aesthetic.</p>
+      <div class="btn-row">
+        <a class="btn" href="/fleet.html" data-nav>View Fleet</a>
+        <a class="btn secondary" href="/contact.html" data-nav>Book Service</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-strip container" data-animate>
+    <div>Fully Insured</div><div>Pro Chauffeurs</div><div>GPS Tracked</div><div>24/7 Service</div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="grid cards-3">
+        <article class="card" data-animate><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=80" alt="Luxury car"/><div class="card-body"><h3>Exotic & Luxury Car Hire</h3><p>Premium sedans and supercars for business, events, and private use.</p><a class="btn" href="/services.html" data-nav>Learn More</a></div></article>
+        <article class="card" data-animate><img src="https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&w=800&q=80" alt="Luxury van"/><div class="card-body"><h3>VIP Chauffeurs</h3><p>Professionally trained drivers with confidentiality-first service.</p><a class="btn" href="/services.html" data-nav>Learn More</a></div></article>
+        <article class="card" data-animate><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=800&q=80" alt="Secure transport"/><div class="card-body"><h3>Secure Transport</h3><p>Discrete close-protection aware mobility for high-profile clients.</p><a class="btn" href="/services.html" data-nav>Learn More</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">© Obsidian Auto Group · London · Private Hire · Elite Service</footer>
+  <script src="/app.js"></script>
 </body>
 </html>

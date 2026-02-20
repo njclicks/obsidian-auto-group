@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book | Obsidian Auto Group</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page-transition"></div>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="/index.html" data-nav><h1>Obsidian Auto Group</h1><span>Private, Premium, Discreet</span></a>
+      <nav class="menu">
+        <a href="/index.html" data-nav>Home</a>
+        <a href="/fleet.html" data-nav>Fleet</a>
+        <a href="/services.html" data-nav>Services</a>
+        <a class="active" href="/contact.html" data-nav>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Confirm Booking</h2>
+      <div class="form-wrap" data-animate>
+        <form action="/book" method="POST">
+          <input name="name" placeholder="Full Name" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <select name="city"><option>London</option><option>Manchester</option><option>Birmingham</option><option>Nottingham</option></select>
+          <select name="vehicle"><option>Lamborghini Huracan</option><option>Rolls Royce Ghost</option><option>Luxury Van</option><option>Armored SUV</option></select>
+          <textarea name="details" rows="4" placeholder="Trip details"></textarea>
+          <button class="btn">Confirm Booking</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">Alternatively call concierge: +44 20 0000 0000</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
