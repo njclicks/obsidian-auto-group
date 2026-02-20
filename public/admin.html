@@ -1,0 +1,14 @@
+
+<!DOCTYPE html>
+<html>
+<head><title>Admin</title></head>
+<body>
+<h2>Admin Dashboard</h2>
+<div id="bookings"></div>
+<script>
+fetch('/bookings').then(r=>r.json()).then(d=>{
+document.getElementById('bookings').innerHTML=JSON.stringify(d,null,2)
+})
+</script>
+</body>
+</html>
